@@ -1,0 +1,61 @@
+name: ml_env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+
+  # Core
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+
+  # Deep Learning
+  - pytorch
+  - torchvision
+  - torchaudio
+
+  # Boosting
+  - xgboost
+  - lightgbm
+
+  # CV
+  - opencv
+  - pillow
+
+  # Jupyter
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - ipywidgets
+
+  # Utils
+  - requests
+  - beautifulsoup4
+  - lxml
+  - joblib
+  - psutil
+
+  - pip
+
+  - pip:
+      - tensorflow
+      - keras
+      - transformers
+      - datasets
+      - tokenizers
+      - sentencepiece
+      - catboost
+      - albumentations
+      - tqdm
+      - wandb
+      - tensorboard
+      - optuna
+      - shap
+      - fastapi
+      - uvicorn
